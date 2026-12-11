@@ -1,0 +1,10 @@
+Scenario,Ticker,Stressed_EBIT,Stressed_FCFF_SteadyWC,Stressed_Interest,Post_Interest_Cash_Headroom
+Baseline (FY26 Actual),TATASTEEL,23800.0,13620.36,8066.0,8121.8
+Baseline (FY26 Actual),JSWSTEEL,21468.0,13668.56,8922.0,5887.97
+Baseline (FY26 Actual),SAIL,6664.0,2218.39,1454.0,1129.98
+Moderate Downcycle (-300 bps EBITDA),TATASTEEL,16835.8,8872.89,8066.0,3374.34
+Moderate Downcycle (-300 bps EBITDA),JSWSTEEL,15903.9,8816.29,8922.0,1035.69
+Moderate Downcycle (-300 bps EBITDA),SAIL,3339.67,-270.07,1454.0,-1358.47
+"Severe Downcycle (-500 bps, +150 bps Debt)",TATASTEEL,12193.0,5707.92,9451.73,-735.29
+"Severe Downcycle (-500 bps, +150 bps Debt)",JSWSTEEL,12194.5,5581.44,10411.65,-3498.23
+"Severe Downcycle (-500 bps, +150 bps Debt)",SAIL,1123.45,-1929.03,1932.92,-3375.93

@@ -1,0 +1,6 @@
+Check,Scope,Metric,Status
+CFO Decomposition (OCF_Before_WC + WC + Taxes = CFO),FY22-FY26 (15 rows),Max diff = 1.00 Cr,PASS
+Net Cash Flow Identity (CFO + CFI + CFF = Net Change),FY21-FY26 (18 rows),Max diff = 1.00 Cr,PASS
+Net CapEx Identity (Gross CapEx + Asset Sales = Net CapEx),FY22-FY26 (15 rows),Max diff = 1.00 Cr,PASS
+Zero Missing Values in 27 Core Task 3 Fields,FY22-FY26 (15 rows),Nulls = 0,PASS
+Opening FY21 Lag Fields Complete,FY21 (3 rows),Nulls = 0,PASS
